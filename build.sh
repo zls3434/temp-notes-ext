@@ -133,10 +133,8 @@ step_package() {
     echo "──────────────────────────────────────────────────"
 
     # 执行 vsce 打包
-    # --allow-missing-repository: 跳过缺少 repository 字段的警告确认
-    # --skip-license: 跳过缺少 LICENSE 文件的警告确认
-    echo "  $ npx @vscode/vsce package --allow-missing-repository --skip-license"
-    if ! npx @vscode/vsce package --allow-missing-repository --skip-license 2>&1; then
+    echo "  $ npx @vscode/vsce package"
+    if ! npx @vscode/vsce package 2>&1; then
         echo -e "${RED}${BRIGHT}  ❌ VSIX 打包失败${RESET}"
         exit 1
     fi

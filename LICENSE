@@ -1,0 +1,48 @@
+MIT License
+
+Copyright (c) 2026 zls3434
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Licenses
+
+This project uses the following third-party libraries:
+
+### CodeMirror and related packages
+- codemirror (MIT License)
+- @codemirror/lang-markdown (MIT License)
+- @codemirror/language-data (MIT License)
+- @codemirror/state (MIT License)
+- @codemirror/theme-one-dark (MIT License)
+- @codemirror/autocomplete (MIT License)
+- @codemirror/commands (MIT License)
+- @codemirror/language (MIT License)
+- @codemirror/view (MIT License)
+- @lezer/common (MIT License)
+- @lezer/highlight (MIT License)
+- @lezer/lr (MIT License)
+- @lezer/markdown (MIT License)
+- @codemirror/lang-html (MIT License)
+- @codemirror/lang-javascript (MIT License)
+- @codemirror/lang-css (MIT License)
+- and other related CodeMirror packages
+
+All CodeMirror packages are licensed under the MIT License.

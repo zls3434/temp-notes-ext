@@ -1,0 +1,73 @@
+{
+  "name": "temp-notes",
+  "displayName": "临时笔记",
+  "description": "在侧边栏资源管理器下方提供临时笔记抽屉，支持Markdown语法高亮",
+  "publisher": "zls3434",
+  "icon": "icons/icon.png",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "views": {
+      "explorer": [
+        {
+          "id": "tempNotesView",
+          "name": "临时笔记",
+          "icon": "icons/icon.svg",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "tempNotes.copy",
+        "title": "临时笔记: 快速复制",
+        "icon": "$(clippy)"
+      },
+      {
+        "command": "tempNotes.clear",
+        "title": "临时笔记: 一键清空",
+        "icon": "$(trash)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "tempNotes.copy",
+          "when": "view == tempNotesView",
+          "group": "navigation"
+        },
+        {
+          "command": "tempNotes.clear",
+          "when": "view == tempNotesView",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "node esbuild.js",
+    "watch": "node esbuild.js --watch"
+  },
+  "dependencies": {
+    "@codemirror/lang-markdown": "^6.0.0",
+    "@codemirror/language-data": "^6.0.0",
+    "@codemirror/state": "^6.0.0",
+    "@codemirror/theme-one-dark": "^6.0.0",
+    "codemirror": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.9.1",
+    "canvas": "^3.2.3",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.3.0"
+  }
+}

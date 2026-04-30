@@ -1,0 +1,87 @@
+{
+  /**
+   * ============================================================================
+   * 文件：tsconfig.json
+   * 修改日期：2026-04-30
+   * 修改人：zls3434
+   * 修改目的：配置 TypeScript 编译选项，用于 VSCode 语言服务器类型检查
+   * 主要功能：定义编译目标、模块系统、输出目录、源码目录及严格类型检查规则
+   * 项目角色：VSCode TS 语言服务器使用此配置进行类型检查和智能提示，
+   *           esbuild 构建时不依赖此文件（使用自身配置）
+   *
+   * 注意：实际构建由 esbuild.js 完成，此文件主要用于 IDE 类型检查
+   * ============================================================================
+   */
+  "compilerOptions": {
+
+    /**
+     * target - 编译输出的 JavaScript 语言版本
+     * ES2020 支持 optional chaining、nullish coalescing 等现代语法
+     */
+    "target": "ES2020",
+
+    /**
+     * module - 模块系统规范
+     * commonjs 适配 Node.js 运行时（VSCode 扩展环境）
+     */
+    "module": "commonjs",
+
+    /**
+     * moduleResolution - 模块解析策略
+     * node 使用 Node.js 模块解析规则，确保 VSCode TS 语言服务器
+     * 能正确解析相对路径导入（如 './notesViewProvider'）
+     */
+    "moduleResolution": "node",
+
+    /**
+     * lib - 编译时可用的 TypeScript 类型库声明
+     * ES2020 提供标准内置对象类型，DOM 提供 Webview 端 DOM API 类型
+     */
+    "lib": ["ES2020", "DOM"],
+
+    /**
+     * outDir - 编译输出目录（tsc 不用于构建，但需要配置以避免报错）
+     */
+    "outDir": "out",
+
+    /**
+     * rootDir - 源代码根目录
+     */
+    "rootDir": "src",
+
+    /**
+     * sourceMap - 生成 source map 以便调试
+     */
+    "sourceMap": true,
+
+    /**
+     * strict - 启用所有严格类型检查选项
+     */
+    "strict": true,
+
+    /**
+     * esModuleInterop - 启用 ES 模块互操作性
+     */
+    "esModuleInterop": true,
+
+    /**
+     * skipLibCheck - 跳过声明文件的类型检查以加速编译
+     */
+    "skipLibCheck": true,
+
+    /**
+     * forceConsistentCasingInFileNames - 强制文件名大小写一致
+     */
+    "forceConsistentCasingInFileNames": true
+  },
+
+  /**
+   * include - 指定编译器应包含的文件范围
+   */
+  "include": ["src/**/*"],
+
+  /**
+   * exclude - 指定编译器应排除的文件范围
+   */
+  "exclude": ["node_modules", "out", ".vscode"]
+}

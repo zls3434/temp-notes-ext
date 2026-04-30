@@ -4,6 +4,8 @@
   "description": "在侧边栏资源管理器下方提供临时笔记抽屉，支持Markdown语法高亮",
   "publisher": "zls3434",
   "icon": "icons/icon.png",
+  "repository": "https://github.com/zls3434/temp-notes",
+  "license": "MIT",
   "version": "0.1.0",
   "engines": {
     "vscode": "^1.85.0"
